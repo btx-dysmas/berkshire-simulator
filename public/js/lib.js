@@ -92,7 +92,7 @@ export const css = (name) => getComputedStyle(document.documentElement).getPrope
 
 // Series colors. The dark set is lighter so lines stay readable on a dark panel.
 const LIGHT = ["#1d5a4c", "#5b86b8", "#b7832f", "#8e5a9c", "#c46a5a", "#7fb3a5", "#6b7380"];
-const DARK = ["#6cc1a6", "#7fa6de", "#d9a54a", "#b58bc6", "#e0907f", "#8ccab9", "#9aa4b4"];
+const DARK = ["#6cc1a6", "#c4b79c", "#d9a54a", "#b58bc6", "#e0907f", "#8ccab9", "#a3a3a3"];
 export const color = (i) => (isDark() ? DARK : LIGHT)[i % LIGHT.length];
 
 export function setTheme(dark) {
