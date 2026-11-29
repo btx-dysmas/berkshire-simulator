@@ -72,7 +72,6 @@ code, .mono { font-family: var(--mono); font-size: 13.5px; }
 /* Top bar */
 .top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 28px; height: 62px; padding: 0 36px; background: var(--panel); border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 600; font-size: 16px; white-space: nowrap; }
-.brand::before { content: ""; width: 18px; height: 18px; border-radius: 4px; background: var(--fill) url("/favicon.svg") center / cover; }
 .brand:hover { text-decoration: none; }
 .omni { position: relative; flex: 0 1 360px; }
 .omni input { width: 100%; height: 38px; font-size: 14.5px; padding: 0 12px; border: 1px solid transparent; border-radius: 8px; background: var(--field); outline: none; }
